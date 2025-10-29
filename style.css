@@ -1,0 +1,513 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color:  #646262;  
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.info-container {
+    background-color: #ddd;
+    margin: 15px auto;
+    font-family: Arial, sans-serif;
+    border: 2px solid #2a60f5;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.info-title {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+    border-bottom: 2px solid #2a60f5;
+    padding-bottom: 10px;
+}
+
+.trem-item {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.trem-name {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 3px;
+}
+
+.trem-info {
+    color: #666;
+    font-size: 14px;
+    display: block;
+    margin-left: 23px;
+}
+
+.bottom-menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    display: flex;
+    justify-content: space-around; 
+    padding: 10px 0;
+    z-index: 1000;
+    overflow-x: auto; 
+    white-space: nowrap; 
+}
+
+.menu-item {
+    flex: 0 0 auto; 
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    font-size: 14px;
+    margin: 0 5px; 
+    display: inline-block; 
+}
+
+.menu-item:hover {
+    background-color: #555;
+}
+
+.piranha {
+    align-items: center;
+    text-align: center;
+    border-radius: 8px;
+    height: 300px;
+    color: #2a60f5;
+}
+
+.info-container {
+    background-color: #ffffff;
+    width: 80%;
+    max-width: 80%;
+    margin: 15px auto;
+    padding: 20px;
+    border: 2px solid #2a60f5;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.info-title {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+    border-bottom: 2px solid #2a60f5;
+    padding-bottom: 10px;
+}
+
+.trem-item {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+}
+
+
+.trem-name {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 3px;
+}
+
+.trem-info {
+    color: #666;
+    font-size: 14px;
+    display: block;
+    margin-left: 23px;
+}
+
+.circulo{
+    padding: 10px;
+    background-color: aqua;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-image: url("img/gato_gamer.jpg");
+    background-size: cover;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    text-align: center;
+    align-items: center;
+    width: 50%;
+    padding: 10px;
+    background-color: #e9b8b5;
+    color: rgb(70, 53, 53);
+    border: none;
+    border-radius: 24px;
+    font-size: 16px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.botao_entrar {
+    background-color: #3498db;
+}
+
+.usuario {
+    margin-bottom: 20px;
+    padding-left: 2px;
+    position: relative;
+}
+
+.relatorio-container {
+    width: 70%;
+    max-width: 70%;
+    margin: 0 auto;
+    background-color: rgb(245, 244, 244);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.relatorio-header {
+    background-color: #f7cbcb;
+    color: rgb(0, 0, 0);
+    padding: 15px 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.relatorio-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.relatorio-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid #2b2b2baf;
+    display: flex;
+    flex-direction: column;
+    word-wrap: break-word;
+    box-sizing: border-box;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.item-tipo {
+    font-weight: bold;
+    color: #e74c3c; 
+}
+
+.item-tipo.chegada {
+    color: #2ecc71; 
+}
+
+.item-tipo.informacao {
+    color: #3498db; 
+}
+
+.item-tipo.atencao {
+    color: #f39c12; 
+}
+
+.item-hora {
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+.item-descricao {
+    color: #333;
+}
+
+.senha {
+    max-width: 50%;
+    text-align: center;
+    background-color: brown;
+    border-radius: 2px;
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
+    border-width: 2px;
+}
+
+.img img {
+    width: 500px;   
+    height: auto;  
+    border-radius: 6px; 
+}
+
+.login-container {
+    background-color: rgb(126, 125, 125);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 250px;
+
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #000000;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 24px;
+    box-sizing: border-box;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.forgot-password {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.forgot-password a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+.checkbox-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.checkbox-item {
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.checkbox-item:hover {
+    background-color: #ffffff;
+}
+
+.checkbox-item input[type="checkbox"] {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+.checkbox-item label {
+    cursor: pointer;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 0px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+
+.forgot-adm a {
+    display: block;
+    color: #000000;
+    text-decoration: none;
+    text-align: center;
+}
+
+.forgot-adm a:hover {
+    text-decoration: underline;
+}
+
+.add_user {
+    background-color: #ddd;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    border-color: #000000;
+    border-style: solid;
+    border-width: 2px;
+}
+
+.circulo-adm {
+    padding: 10px;
+    background-color: aqua;
+     width: 70px;
+     height: 70px;
+     border-radius: 50%;
+     background-image: url("img/perfil.jpg");
+     background-size: cover;
+    
+}
+
+a{
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 480px) {
+    .relatorio-container {
+        padding: 0 10px;
+    }
+
+    .relatorio-item {
+        padding: 10px 12px;
+    }
+
+    .item-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .item-hora {
+        font-size: 12px;
+        margin-top: 5px;
+    }
+
+    .item-descricao {
+        font-size: 14px;
+    }
+}
+
+input, button, label {
+    font-size: 16px;
+  }
+
+  .card{
+       background-color: rgb(150, 141, 141);
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 250px;
+  }
+
+  .card {
+    background-color: #7e7d7d;  
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    margin: 120px auto; 
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.card .loguim {
+    margin-bottom: 15px;
+}
+
+.card input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 24px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+.card button {
+    width: 100%;
+    padding: 10px;
+    background-color: #3498db;  
+    color: white;
+    border: none;
+    border-radius: 24px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #2980b9;
+}
+
+.forgot-adm a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.forgot-adm a:hover {
+    text-decoration: underline;
+}
+ .loguim{
+    padding: 35px;
+    border-radius: 15px;
+ }
+
+.sele {
+    border-radius: 15px;
+    text-align: center;
+
+}
+
+body { font-family: Arial; margin: 40px; background: #f5f5f5; 
+}
+
+ h1 { color: #0a4; 
+}
+
+form { margin-bottom: 20px; background: white; padding: 15px; border-radius: 10px; 
+}
+
+table { border-collapse: collapse; width: 100%; background: white; 
+}
+
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; 
+}
+
+th { background: #e0ffe0; 
+}
+
+input, button { padding: 8px; margin: 5px 0; 
+}
+
+.msg { background: #d4ffd4; border: 1px solid #0a0; padding: 10px; border-radius: 5px; margin-bottom: 15px; 
+}
+
+.btn { background: #0a4; color: white; border: none; border-radius: 5px; cursor: pointer; 
+}
+
+.btn:hover { background: #097; 
+}
